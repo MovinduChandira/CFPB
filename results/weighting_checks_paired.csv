@@ -1,0 +1,9 @@
+noise,method,mean_diff_vs_CE,se,seeds_better,paired_t_p
+0.0,B + conf-weighted,-0.0009,0.0019,4/5,0.6516
+0.0,B + conf-weighted (class-normalised),0.0207,0.0005,5/5,0.0
+0.1,B + conf-weighted,0.0056,0.0015,5/5,0.0187
+0.1,B + conf-weighted (class-normalised),0.0324,0.0019,5/5,0.0001
+0.2,B + conf-weighted,0.0079,0.0018,5/5,0.0118
+0.2,B + conf-weighted (class-normalised),0.0334,0.0023,5/5,0.0001
+0.3,B + conf-weighted,0.0041,0.0014,4/5,0.0469
+0.3,B + conf-weighted (class-normalised),0.0295,0.0024,5/5,0.0002

@@ -1,0 +1,8 @@
+step,rows,removed
+loaded,439098,0
+valid date,439098,0
+non-empty narrative,170900,268198
+non-empty issue,170900,0
+product = debt collection,170900,0
+year in 2024/2025,170900,0
+drop exact duplicate narratives (keep earliest),124039,46861

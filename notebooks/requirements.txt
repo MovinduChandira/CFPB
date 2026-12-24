@@ -1,0 +1,23 @@
+# Data handling
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+pyarrow>=14.0
+
+# Classical ML and evaluation
+scikit-learn>=1.3
+
+# Plotting
+matplotlib>=3.7
+seaborn>=0.12
+
+# NLP and deep learning (notebooks 03 to 06)
+torch>=2.1
+transformers>=4.35
+sentence-transformers>=2.2
+cleanlab>=2.5
+
+# Notebook and utilities
+jupyter
+ipykernel
+tqdm

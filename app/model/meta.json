@@ -1,0 +1,26 @@
+{
+ "classes": [
+  "Attempts to collect debt not owed",
+  "Communication tactics",
+  "Electronic communications",
+  "False statements or representation",
+  "Threatened to contact someone or share information improperly",
+  "Took or threatened to take negative or legal action",
+  "Written notification about debt"
+ ],
+ "hidden": 256,
+ "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+ "max_seq_length": 256,
+ "temperature": 1.9500000000000002,
+ "low_confidence_threshold": 0.43242305517196655,
+ "trained_on": "47,565 debt collection complaints with consumer narratives from 2024 (CFPB Consumer Complaint Database), issue labels as given.",
+ "model": "Model D: confidence-weighted (class-normalised) cross-entropy on frozen MiniLM embeddings",
+ "seed": 42,
+ "epochs": 7,
+ "val_macro_f1_2024": 0.4730864317126234,
+ "test_macro_f1_2025": 0.4350494100114834,
+ "test_accuracy_2025": 0.5378119314633285,
+ "test_top3_accuracy_2025": 0.8746571808727293,
+ "test_ece_temperature_scaled": 0.021121191311469112,
+ "exported": "2026-12-24"
+}
