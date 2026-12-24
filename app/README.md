@@ -21,3 +21,4 @@ Deploy on Streamlit Community Cloud
 1. Push the repo to GitHub. Commit `app/` including `app/model/` (a few hundred KB). Do not commit `data/`.
 2. On share.streamlit.io choose the repo and set the main file path to `app/app.py`.
 3. Deploy. It installs `app/requirements.txt` automatically.
+4. Streamlit: https://da8pvsgrgx5pdjbrufwxbf.streamlit.app/
